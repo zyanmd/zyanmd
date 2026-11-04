@@ -25,9 +25,42 @@
 ### 🛠️ Tech Stack & Tools
 
 <div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,python,php,react,nextjs,laravel,tailwind,nodejs,express,prisma,mysql,postgres,mongodb,vercel,cloudflare,git,vite&perline=9" alt="Tech Stack" />
-  </a>
+
+  <p align="center">
+    <b>Languages</b><br />
+    <a href="https://skillicons.dev">
+      <img src="https://skillicons.dev/icons?i=js,ts,python,php,html,css,c,cpp,cs,java,go,rust,bash&perline=13" alt="Languages" />
+    </a>
+  </p>
+
+  <p align="center">
+    <b>Frontend & UI</b><br />
+    <a href="https://skillicons.dev">
+      <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,svelte,tailwind,bootstrap,sass,redux,vite,webpack,figma&perline=12" alt="Frontend & UI" />
+    </a>
+  </p>
+
+  <p align="center">
+    <b>Backend & Frameworks</b><br />
+    <a href="https://skillicons.dev">
+      <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,django,flask,laravel,spring,graphql&perline=9" alt="Backend & Frameworks" />
+    </a>
+  </p>
+
+  <p align="center">
+    <b>Databases & ORM</b><br />
+    <a href="https://skillicons.dev">
+      <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite,supabase,firebase,mariadb,prisma&perline=9" alt="Databases & ORM" />
+    </a>
+  </p>
+
+  <p align="center">
+    <b>DevOps, Cloud & Tools</b><br />
+    <a href="https://skillicons.dev">
+      <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,kubernetes,linux,ubuntu,nginx,aws,gcp,cloudflare,vercel,postman,vscode&perline=14" alt="DevOps, Cloud & Tools" />
+    </a>
+  </p>
+
 </div>
 
 <br />
