@@ -22,14 +22,11 @@
 
 ## Tentang Saya
 
-Saya **Raihan** — mahasiswa **Teknik Informatika** yang berbasis di **Pekanbaru**.
+Halo, saya Raihan — mahasiswa Teknik Informatika di Pekanbaru.
 
-Di luar jam kuliah, saya senang membangun proyek untuk belajar sambil berkarya: aplikasi web, asisten AI, bot, sampai game RPG. Bagi saya, cara terbaik memahami teknologi adalah langsung membuat sesuatu dengannya.
+Saya suka membangun sesuatu. Kadang web, kadang bot, kadang cuma eksperimen kecil buat lihat "oh, ternyata bisa begini". Dari situ saya belajar paling banyak: bikin dulu, coba jalan, rusak dikit, perbaiki lagi.
 
-- Mahasiswa Teknik Informatika di Pekanbaru
-- Builder berbagai proyek — web, AI, bot, dan game
-- Terus belajar lewat eksperimen dan proyek nyata
-- Prinsip kerja: *build, test, improve*
+Di luar kuliah, saya biasanya ngulik hal baru dan ngerapiin proyek-proyek lama. Belum jadi apa-apa sih, tapi pelan-pelan selalu ada yang jadi.
 
 <br />
 
